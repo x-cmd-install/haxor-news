@@ -65,3 +65,15 @@
     - mail@beyermatthias.de
   licenses:
     - Apache-2.0
+- repo: vaur
+  srcname: haxor-news
+  binname: haxor-news
+  visiblename: haxor-news
+  version: 0.4.2
+  origversion: 0.4.2-1
+  status: newest
+  summary: A Hacker News command line interface
+  maintainers:
+    - xenopathic@aur
+  licenses:
+    - Apache
